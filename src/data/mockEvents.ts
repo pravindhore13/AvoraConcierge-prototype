@@ -166,16 +166,108 @@ export const pictorialEvents: PictorialEvent[] = [
     status: "Available",
     tasteTags: ["polo", "quiet", "gold", "leaders"],
   },
+  {
+    id: "ev-tomorrowland",
+    title: "Tomorrowland",
+    category: "concert",
+    genre: "Festival / EDM",
+    when: "Fri–Sun · Jul 2027",
+    where: "De Schorre",
+    city: "Boom, Belgium",
+    imageUrl:
+      "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=1200&q=80",
+    access: "DreamVille exclusive · Friendship Garden path",
+    hospitality: "Private lodge · dedicated host · quiet recovery suite",
+    venueDetails:
+      "Full-weekend festival routing — airport meet, DreamVille lodging, stage-side hospitality, and staged egress after the closing set. Guest credentials and wristbands managed as one sequence.",
+    notes: "International flight windows held; privacy preference for founder groups.",
+    status: "Limited",
+    tasteTags: ["vip", "gold", "leaders", "mobility"],
+  },
+  {
+    id: "ev-ucl-final",
+    title: "UEFA Champions League Final",
+    category: "sport",
+    genre: "Football",
+    when: "Sat · May 2027 · 21:00",
+    where: "Final stadium · UEFA hospitality",
+    city: "Europe",
+    imageUrl:
+      "https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1200&q=80",
+    access: "UEFA Club · pitch-facing premium seats",
+    hospitality: "Pre-match supper · half-time service · post-match lounge",
+    venueDetails:
+      "Flagship European final night. Dedicated entrance lane, corporate box sightlines, and post-whistle holding room for client conversations before city transfer.",
+    notes: "Hotel + ground transfer held as one package; kit colours confirmed closer to the draw.",
+    status: "Hold",
+    tasteTags: ["vip", "gold", "leaders"],
+  },
+  {
+    id: "ev-f1-monaco",
+    title: "Monaco Grand Prix",
+    category: "sport",
+    genre: "Formula One",
+    when: "Fri–Sun · May 2027",
+    where: "Circuit de Monaco",
+    city: "Monte Carlo",
+    imageUrl:
+      "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
+    access: "Harbour-view terrace · Casino Square sightlines",
+    hospitality: "Yacht-adjacent lounge · champagne service · guest hosting",
+    venueDetails:
+      "Street-circuit weekend with harbour hospitality, villa or hotel hold, and timed movement between practice, quali, and race. Harbour tender option for discreet arrivals.",
+    notes: "Pairs with evening Riviera dining; yacht day available on request.",
+    status: "Limited",
+    tasteTags: ["gold", "vip", "mobility", "leaders"],
+  },
+  {
+    id: "ev-f1-silverstone",
+    title: "British Grand Prix · Silverstone",
+    category: "sport",
+    genre: "Formula One",
+    when: "Fri–Sun · Jul 2027",
+    where: "Silverstone Circuit",
+    city: "Northamptonshire, UK",
+    imageUrl:
+      "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80",
+    access: "Paddock Club · Hangar & Straight Club options",
+    hospitality: "Full race-weekend suite dining · guest desk",
+    venueDetails:
+      "Home of British motor racing — paddock-level access, suite hospitality overlooking the Hangar Straight, and helicopter or chauffeur staging from London held as one route.",
+    notes: "Weather contingency for outdoor terrace; London hotel night optional.",
+    status: "Available",
+    tasteTags: ["gold", "vip", "mobility", "leaders"],
+  },
+  {
+    id: "ev-parookaville",
+    title: "Parookaville",
+    category: "concert",
+    genre: "Festival / EDM",
+    when: "Fri–Sun · Jul 2027",
+    where: "Airport Weeze festival grounds",
+    city: "Weeze, Germany",
+    imageUrl:
+      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    access: "VIP / Golden Circle credentials",
+    hospitality: "Air-cooled lounge · private rest pods · host desk",
+    venueDetails:
+      "Three-day EDM festival with VIP routing from drop-off to stage sightlines. Transfers, guest wristbands, and overnight contingency coordinated by desk.",
+    notes: "Strong NextGen / founder group fit; Düsseldorf hotel hold available.",
+    status: "Available",
+    tasteTags: ["vip", "leaders", "mobility"],
+  },
 ];
 
 /** Personalized “For you” set — gold / polo / VIP leaning first */
 export const forYouEventIds = [
   "ev-f1-ad",
+  "ev-f1-monaco",
+  "ev-ucl-final",
+  "ev-tomorrowland",
+  "ev-f1-silverstone",
   "ev-concert-2",
   "ev-tennis",
   "ev-golf",
-  "ev-concert-1",
-  "ev-cricket",
 ];
 
 export function getForYouEvents() {

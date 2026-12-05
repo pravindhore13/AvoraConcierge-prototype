@@ -1,11 +1,13 @@
 import { Link } from "react-router-dom";
+import { BrandLogo } from "../components/BrandLogo";
 import "./PortalPicker.css";
 
 export function PortalPicker() {
   return (
     <div className="picker">
       <div className="picker__inner fade-in-up">
-        <p className="picker__eyebrow">Avora Concierge</p>
+        <BrandLogo to="" size="lg" className="picker__logo" />
+        <p className="picker__eyebrow">Concierge</p>
         <h1 className="picker__title">Choose your portal</h1>
         <p className="picker__sub">
           Prototype for DIFC C-suite members and the managers who arrange for

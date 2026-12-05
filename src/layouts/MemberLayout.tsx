@@ -1,4 +1,5 @@
 import { Link, NavLink, Outlet } from "react-router-dom";
+import { BrandLogo } from "../components/BrandLogo";
 import { memberProfile } from "../data/mockMember";
 import "./PortalLayout.css";
 
@@ -7,9 +8,7 @@ export function MemberLayout() {
     <div className="portal portal--member">
       <header className="portal__bar">
         <div className="portal__bar-inner">
-          <Link to="/" className="portal__brand">
-            Avora
-          </Link>
+          <BrandLogo to="/" size="md" className="portal__brand" />
           <nav className="portal__nav">
             <NavLink to="/member" end>
               Home

@@ -1,4 +1,5 @@
 import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
+import { BrandLogo } from "../components/BrandLogo";
 import { isNavItemActive, managementNav } from "../data/managementNav";
 import "./PortalLayout.css";
 import "./ManagementLayout.css";
@@ -10,9 +11,7 @@ export function ManagementLayout() {
     <div className="mgmt">
       <aside className="mgmt__sidebar">
         <div className="mgmt__sidebar-top">
-          <Link to="/" className="mgmt__brand">
-            Avora
-          </Link>
+          <BrandLogo to="/" size="md" className="mgmt__brand" />
           <p className="mgmt__tenant">DIFC Manager Console</p>
         </div>
 

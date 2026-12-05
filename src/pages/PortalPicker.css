@@ -13,6 +13,15 @@
   max-width: 920px;
 }
 
+.picker__logo {
+  display: block;
+  height: 2.75rem;
+  width: auto;
+  max-width: 14rem;
+  margin-bottom: 1rem;
+  object-fit: contain;
+}
+
 .picker__eyebrow {
   margin: 0 0 0.5rem;
   font-size: 0.8rem;
