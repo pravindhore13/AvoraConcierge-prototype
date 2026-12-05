@@ -1,0 +1,25 @@
+.status-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.status-chip--received {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.status-chip--arranging {
+  background: #fff6e8;
+  color: var(--warning);
+}
+
+.status-chip--confirmed {
+  background: #e8f5ee;
+  color: var(--success);
+}

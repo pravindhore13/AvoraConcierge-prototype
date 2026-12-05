@@ -1,0 +1,224 @@
+.event-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line, #e6e8ec);
+  border-radius: 12px;
+  background: var(--surface-0, #fff);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft, 0 1px 0 rgba(11, 18, 32, 0.04));
+}
+
+.event-card--studio {
+  border-color: color-mix(in srgb, var(--studio-ink, #14201f) 12%, transparent);
+  background: var(--studio-surface, #fffcf7);
+}
+
+.event-card__media {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  cursor: pointer;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #0b1220;
+}
+
+.event-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s ease;
+}
+
+.event-card:hover .event-card__media img {
+  transform: scale(1.04);
+}
+
+.event-card__shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(11, 18, 32, 0.05) 20%,
+    rgba(11, 18, 32, 0.72) 100%
+  );
+  pointer-events: none;
+}
+
+.event-card__badges {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  z-index: 1;
+}
+
+.event-card__cat,
+.event-card__genre {
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.event-card__cat--sport {
+  background: #e8f5ee;
+  color: #1f7a4d;
+}
+
+.event-card__cat--concert {
+  background: #f3e8f6;
+  color: #7a3d8a;
+}
+
+.event-card__genre {
+  background: rgba(255, 255, 255, 0.9);
+  color: #0b1220;
+}
+
+.event-card__headline {
+  position: absolute;
+  left: 0.85rem;
+  right: 0.85rem;
+  bottom: 0.85rem;
+  z-index: 1;
+  text-align: left;
+  color: #fff;
+}
+
+.event-card__headline h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.event-card__headline p {
+  margin: 0.25rem 0 0;
+  font-size: 0.85rem;
+  opacity: 0.92;
+}
+
+.event-card__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.7rem 0.85rem;
+}
+
+.event-card__status {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.45rem;
+  border-radius: 4px;
+}
+
+.event-card__status--available {
+  background: #e8f5ee;
+  color: #1f7a4d;
+}
+
+.event-card__status--hold {
+  background: #e8eef6;
+  color: #002f6c;
+}
+
+.event-card__status--limited {
+  background: #fff6e8;
+  color: #b86e00;
+}
+
+.event-card__toggle {
+  border: none;
+  background: transparent;
+  color: var(--accent, #002f6c);
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.event-card--studio .event-card__toggle {
+  color: var(--studio-accent, #0f6b66);
+}
+
+.event-card__details {
+  padding: 0 0.85rem 1rem;
+  border-top: 1px solid var(--line, #e6e8ec);
+}
+
+.event-card--studio .event-card__details {
+  border-top-color: color-mix(in srgb, var(--studio-ink, #14201f) 12%, transparent);
+}
+
+.event-card__details dl {
+  margin: 0.85rem 0 1rem;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.event-card__details dt {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-muted, #5c6570);
+}
+
+.event-card--studio .event-card__details dt {
+  color: var(--studio-muted, #5c6b69);
+}
+
+.event-card__details dd {
+  margin: 0.2rem 0 0;
+  font-size: 0.9rem;
+  color: var(--ink, #0b1220);
+  line-height: 1.4;
+}
+
+.event-card--studio .event-card__details dd {
+  color: var(--studio-ink, #14201f);
+}
+
+.event-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.event-card__cta {
+  border: none;
+  border-radius: 999px;
+  padding: 0.55rem 1rem;
+  background: var(--accent, #002f6c);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.event-card--studio .event-card__cta {
+  background: var(--studio-accent, #0f6b66);
+}
+
+.event-card__cta--ghost {
+  background: transparent;
+  border: 1px solid var(--line, #e6e8ec);
+  color: var(--ink, #0b1220);
+}
+
+.event-card--studio .event-card__cta--ghost {
+  border-color: color-mix(in srgb, var(--studio-ink) 18%, transparent);
+  color: var(--studio-ink);
+}

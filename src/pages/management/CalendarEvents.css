@@ -1,0 +1,30 @@
+.cal-events__stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cal-events__stack .event-gallery {
+  padding: 1.15rem 1.2rem 1.35rem;
+  background: var(--surface-0);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.cal-events__stack .section-title {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin: 0;
+  color: var(--ink);
+}
+
+.cal-events__stack .section-sub {
+  margin: 0.25rem 0 0;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+.cal-events .event-card--open {
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 28%, transparent);
+}

@@ -1,0 +1,225 @@
+.intent {
+  position: relative;
+  margin-bottom: 2.5rem;
+}
+
+.intent__toast {
+  position: absolute;
+  top: -0.35rem;
+  right: 0;
+  z-index: 5;
+  padding: 0.55rem 0.9rem;
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.88rem;
+  font-weight: 600;
+  box-shadow: 0 8px 24px rgba(11, 18, 32, 0.12);
+}
+
+.intent__form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.intent__label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.intent__shell {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface-0);
+  box-shadow: var(--shadow-soft);
+  padding: 0.85rem 0.95rem 0.75rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.intent__shell:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.intent__shell--ready {
+  border-color: #c5d0e0;
+}
+
+.intent__ai-hint {
+  margin: 0 0 0.45rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.intent__input {
+  width: 100%;
+  resize: none;
+  min-height: 5.5rem;
+  padding: 0.25rem 0.15rem 0.5rem;
+  border: none;
+  background: transparent;
+  color: var(--ink);
+  outline: none;
+  line-height: 1.45;
+}
+
+.intent__input::placeholder {
+  color: #9aa3ad;
+}
+
+.intent__matches {
+  list-style: none;
+  margin: 0 0 0.65rem;
+  padding: 0.35rem 0 0;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  max-height: 12rem;
+  overflow: auto;
+}
+
+.intent__match {
+  width: 100%;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.55rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface-1);
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.intent__match:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.intent__match-kind {
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--champagne);
+}
+
+.intent__match-title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.intent__match-sub {
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.intent__nomatch {
+  margin: 0 0 0.55rem;
+  padding: 0.55rem 0.65rem;
+  border-radius: var(--radius);
+  background: var(--surface-1);
+  border: 1px solid var(--line);
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+}
+
+.intent__date {
+  margin: 0 0 0.65rem;
+  padding: 0.75rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface-1);
+}
+
+.intent__date-label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.intent__date-input {
+  width: 100%;
+  max-width: 16rem;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface-0);
+  color: var(--ink);
+  outline: none;
+}
+
+.intent__date-input:focus {
+  border-color: var(--accent);
+}
+
+.intent__date-hint {
+  margin: 0.45rem 0 0;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.intent__toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--line);
+}
+
+.intent__hint {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.intent__send {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: none;
+  border-radius: 999px;
+  padding: 0.55rem 1rem 0.55rem 1.1rem;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  transition: opacity 0.2s ease, transform 0.15s ease;
+}
+
+.intent__send:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.intent__send:not(:disabled):hover {
+  opacity: 0.92;
+}
+
+.intent__send:not(:disabled):active {
+  transform: scale(0.98);
+}
+
+.intent__send-icon {
+  display: block;
+}
+
+@media (max-width: 640px) {
+  .intent__hint {
+    display: none;
+  }
+}

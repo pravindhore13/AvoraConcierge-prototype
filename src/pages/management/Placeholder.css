@@ -1,0 +1,51 @@
+.placeholder {
+  background: var(--surface-0);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 2rem 1.75rem;
+  max-width: 36rem;
+}
+
+.placeholder__eyebrow {
+  margin: 0 0 0.45rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--champagne);
+}
+
+.placeholder__title {
+  margin: 0 0 0.65rem;
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.placeholder__copy {
+  margin: 0 0 1rem;
+  color: var(--ink-muted);
+  font-size: 1.02rem;
+  line-height: 1.5;
+}
+
+.placeholder__note {
+  margin: 0 0 1.35rem;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+.placeholder__cta {
+  display: inline-flex;
+  padding: 0.65rem 1.15rem;
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.placeholder__cta:hover {
+  opacity: 0.92;
+}
